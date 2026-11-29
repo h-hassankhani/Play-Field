@@ -1,14 +1,14 @@
 # PlayField
 
-یک برنامهٔ سادهٔ جاوا که یک بازیکن (`X`) را روی یک زمین بازی دوبعدی حرکت می‌دهد.
+Ein einfaches Java-Programm, das einen Spieler (`X`) auf einem zweidimensionalen Spielfeld bewegt.
 
-## زمین بازی
+## Spielfeld
 
-زمین بازی یک آرایهٔ دوبعدی از `String` است:
+Das Spielfeld ist ein zweidimensionales `String`-Array:
 
-- `"X"` جای بازیکن است.
-- `"."` یک خانهٔ خالی است.
-- دسترسی به خانه‌ها به شکل `playField[y][x]` است.
+- `"X"` ist die Position des Spielers.
+- `"."` ist ein leeres Feld.
+- Der Zugriff auf ein Feld erfolgt mit `playField[y][x]`.
 
 ```
 . . . . .
@@ -16,24 +16,24 @@
 . . . . .
 ```
 
-## متدها
+## Methoden
 
-| متد | کار |
-|-----|-----|
-| `getPlayerPositon(playField)` | جای بازیکن را به شکل `{x, y}` برمی‌گرداند. اگر بازیکن پیدا نشود، `null` برمی‌گرداند. |
-| `movePlayerLeft(playField, step)` | بازیکن را `step` خانه به چپ می‌برد. |
-| `movePlayerRight(playField, step)` | بازیکن را `step` خانه به راست می‌برد. |
-| `movePlayerUp(playField, step)` | بازیکن را `step` خانه به بالا می‌برد. |
-| `movePlayerDown(playField, step)` | بازیکن را `step` خانه به پایین می‌برد. |
-| `printField(playField)` | زمین بازی را در کنسول چاپ می‌کند. |
+| Methode | Beschreibung |
+|---------|--------------|
+| `getPlayerPositon(playField)` | Gibt die Position des Spielers als `{x, y}` zurück. Wird kein Spieler gefunden, wird `null` zurückgegeben. |
+| `movePlayerLeft(playField, step)` | Bewegt den Spieler um `step` Felder nach links. |
+| `movePlayerRight(playField, step)` | Bewegt den Spieler um `step` Felder nach rechts. |
+| `movePlayerUp(playField, step)` | Bewegt den Spieler um `step` Felder nach oben. |
+| `movePlayerDown(playField, step)` | Bewegt den Spieler um `step` Felder nach unten. |
+| `printField(playField)` | Gibt das Spielfeld in der Konsole aus. |
 
-اگر حرکت بازیکن را از زمین بیرون ببرد، یا `step` صفر یا منفی باشد، بازیکن سر جایش می‌ماند.
+Würde der Spieler das Spielfeld verlassen oder ist `step` null oder negativ, bleibt der Spieler an seiner Position.
 
-## اجرا
+## Ausführen
 
 ```
 javac PlayField.java
 java PlayField
 ```
 
-متد `main` بازیکن را به ترتیب یک خانه به چپ، سه خانه به راست، یک خانه به بالا و دو خانه به پایین می‌برد و بعد از هر حرکت زمین را چاپ می‌کند.
+Die `main`-Methode bewegt den Spieler nacheinander ein Feld nach links, drei Felder nach rechts, ein Feld nach oben und zwei Felder nach unten und gibt nach jedem Schritt das Spielfeld aus.
