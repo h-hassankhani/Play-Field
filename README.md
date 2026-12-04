@@ -1,6 +1,5 @@
 # PlayField
 
-Deutsch | [فارسی](README.fa.md)
 
 Ein kleines Konsolenspiel in Java: Ein Spieler (`X`) bewegt sich mit den Tasten `w`, `a`, `s` und `d` über ein 10 × 10 Spielfeld.
 
